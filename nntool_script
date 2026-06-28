@@ -1,0 +1,14 @@
+set log_level INFO
+set input_divisor 256
+adjust 
+fusions --scaled_match_group 
+fusions -a expression_matcher 
+aquant --force_width 8 --scheme SQ8 --transpose /home/qy/GAP9_SDK/gap9_sdk_private-release-v5.18.5/examples/gap9/SOD_sdk518/SOD_sdk518/quant_imgs/*
+qtune --step * use_ne16=true 
+adjust 
+set graph_produce_node_names true
+set graph_produce_operinfos true
+set graph_monitor_cycles true
+set l3_flash_device $(MODEL_L3_FLASH)
+set l3_ram_device $(MODEL_L3_RAM)
+save_state

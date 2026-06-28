@@ -1,0 +1,2 @@
+/usr/lib/gap_riscv_toolchain/bin/riscv32-unknown-elf-ar qc liblib_openmp.a CMakeFiles/lib_openmp.dir/lib/omp_gcc.c.obj CMakeFiles/lib_openmp.dir/lib/omp.c.obj
+/usr/lib/gap_riscv_toolchain/bin/riscv32-unknown-elf-ranlib liblib_openmp.a

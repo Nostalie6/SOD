@@ -1,0 +1,18 @@
+menu "Board menu"
+
+    comment "Options"
+
+    choice UAV_TYPE
+        prompt "UAV Options"
+
+        config UAV_FN300A
+            bool "FN300A"
+
+        config UAV_FM200B
+            bool "FM200B"
+
+    endchoice
+
+endmenu
+
+source "$(GAP_SDK_HOME)/utils/kconfig/Kconfig"

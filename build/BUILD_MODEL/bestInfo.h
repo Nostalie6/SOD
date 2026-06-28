@@ -1,0 +1,1102 @@
+#ifndef BEST_GRAPHINFO_H
+#define BEST_GRAPHINFO_H
+// Quantized scales can be used round_norm(val * QSCALE, QNORM) giving the real value in Q8
+// Input_1
+#define best_Input_1_OUT_SCALE	0.00390625
+#define best_Input_1_OUT_QSCALE	64
+#define best_Input_1_OUT_QNORM	14
+#define best_Input_1_OUT_ZERO_POINT	0
+#define best_Input_1_Q	0
+// S1_Conv_0_weights
+#define best_S1_Conv_0_weights_OUT_SCALE	0.01775425113737583
+#define best_S1_Conv_0_weights_OUT_QSCALE	73
+#define best_S1_Conv_0_weights_OUT_QNORM	12
+#define best_S1_Conv_0_weights_OUT_ZERO_POINT	128
+#define best_S1_Conv_0_weights_Q	0
+// S2_constant_model_0_conv_bias
+#define best_S2_constant_model_0_conv_bias_OUT_SCALE	6.935254350537434e-05
+#define best_S2_constant_model_0_conv_bias_OUT_QSCALE	73
+#define best_S2_constant_model_0_conv_bias_OUT_QNORM	20
+#define best_S2_constant_model_0_conv_bias_OUT_ZERO_POINT	0
+#define best_S2_constant_model_0_conv_bias_Q	0
+// S3_Conv_0_fusion
+#define best_S3_Conv_0_fusion_OUT_SCALE	0.1189831808501599
+#define best_S3_Conv_0_fusion_OUT_QSCALE	122
+#define best_S3_Conv_0_fusion_OUT_QNORM	10
+#define best_S3_Conv_0_fusion_OUT_ZERO_POINT	24
+#define best_S3_Conv_0_fusion_Q	0
+// S4_Conv_2_weights
+#define best_S4_Conv_2_weights_OUT_SCALE	0.0038154814392328262
+#define best_S4_Conv_2_weights_OUT_QSCALE	125
+#define best_S4_Conv_2_weights_OUT_QNORM	15
+#define best_S4_Conv_2_weights_OUT_ZERO_POINT	128
+#define best_S4_Conv_2_weights_Q	0
+// S5_constant_model_1_conv_bias
+#define best_S5_constant_model_1_conv_bias_OUT_SCALE	0.00045397811811466774
+#define best_S5_constant_model_1_conv_bias_OUT_QSCALE	119
+#define best_S5_constant_model_1_conv_bias_OUT_QNORM	18
+#define best_S5_constant_model_1_conv_bias_OUT_ZERO_POINT	0
+#define best_S5_constant_model_1_conv_bias_Q	0
+// S6_Conv_2_fusion
+#define best_S6_Conv_2_fusion_OUT_SCALE	0.383728214338714
+#define best_S6_Conv_2_fusion_OUT_QSCALE	98
+#define best_S6_Conv_2_fusion_OUT_QNORM	8
+#define best_S6_Conv_2_fusion_OUT_ZERO_POINT	23
+#define best_S6_Conv_2_fusion_Q	0
+// S7_Conv_4_weights
+#define best_S7_Conv_4_weights_OUT_SCALE	0.009168071672320366
+#define best_S7_Conv_4_weights_OUT_QSCALE	75
+#define best_S7_Conv_4_weights_OUT_QNORM	13
+#define best_S7_Conv_4_weights_OUT_ZERO_POINT	128
+#define best_S7_Conv_4_weights_Q	0
+// S8_constant_model_2_conv_bias
+#define best_S8_constant_model_2_conv_bias_OUT_SCALE	0.0035180477717488418
+#define best_S8_constant_model_2_conv_bias_OUT_QSCALE	115
+#define best_S8_constant_model_2_conv_bias_OUT_QNORM	15
+#define best_S8_constant_model_2_conv_bias_OUT_ZERO_POINT	0
+#define best_S8_constant_model_2_conv_bias_Q	0
+// S9_Conv_4_fusion
+#define best_S9_Conv_4_fusion_OUT_SCALE	0.11812467770867968
+#define best_S9_Conv_4_fusion_OUT_QSCALE	121
+#define best_S9_Conv_4_fusion_OUT_QNORM	10
+#define best_S9_Conv_4_fusion_OUT_ZERO_POINT	70
+#define best_S9_Conv_4_fusion_Q	0
+// S10_Conv_6_weights
+#define best_S10_Conv_6_weights_OUT_SCALE	0.006415494717657566
+#define best_S10_Conv_6_weights_OUT_QSCALE	105
+#define best_S10_Conv_6_weights_OUT_QNORM	14
+#define best_S10_Conv_6_weights_OUT_ZERO_POINT	128
+#define best_S10_Conv_6_weights_Q	0
+// S11_constant_model_3_conv_bias
+#define best_S11_constant_model_3_conv_bias_OUT_SCALE	0.00246180633210619
+#define best_S11_constant_model_3_conv_bias_OUT_QSCALE	81
+#define best_S11_constant_model_3_conv_bias_OUT_QNORM	15
+#define best_S11_constant_model_3_conv_bias_OUT_ZERO_POINT	0
+#define best_S11_constant_model_3_conv_bias_Q	0
+// S12_Conv_6_fusion
+#define best_S12_Conv_6_fusion_OUT_SCALE	0.09397980185116038
+#define best_S12_Conv_6_fusion_OUT_QSCALE	96
+#define best_S12_Conv_6_fusion_OUT_QNORM	10
+#define best_S12_Conv_6_fusion_OUT_ZERO_POINT	88
+#define best_S12_Conv_6_fusion_Q	0
+// S13_Conv_6_fusion_qout0
+#define best_S13_Conv_6_fusion_qout0_OUT_SCALE	0.11812467770867968
+#define best_S13_Conv_6_fusion_qout0_OUT_QSCALE	121
+#define best_S13_Conv_6_fusion_qout0_OUT_QNORM	10
+#define best_S13_Conv_6_fusion_qout0_OUT_ZERO_POINT	70
+#define best_S13_Conv_6_fusion_qout0_Q	0
+// S14_Conv_8_weights
+#define best_S14_Conv_8_weights_OUT_SCALE	0.006414973177015781
+#define best_S14_Conv_8_weights_OUT_QSCALE	105
+#define best_S14_Conv_8_weights_OUT_QNORM	14
+#define best_S14_Conv_8_weights_OUT_ZERO_POINT	128
+#define best_S14_Conv_8_weights_Q	0
+// S15_constant_model_4_conv_bias
+#define best_S15_constant_model_4_conv_bias_OUT_SCALE	0.0006028779080564519
+#define best_S15_constant_model_4_conv_bias_OUT_QSCALE	79
+#define best_S15_constant_model_4_conv_bias_OUT_QNORM	17
+#define best_S15_constant_model_4_conv_bias_OUT_ZERO_POINT	0
+#define best_S15_constant_model_4_conv_bias_Q	0
+// S16_Conv_8_fusion
+#define best_S16_Conv_8_fusion_OUT_SCALE	0.06838619662266152
+#define best_S16_Conv_8_fusion_OUT_QSCALE	70
+#define best_S16_Conv_8_fusion_OUT_QNORM	10
+#define best_S16_Conv_8_fusion_OUT_ZERO_POINT	33
+#define best_S16_Conv_8_fusion_Q	0
+// S17_Conv_8_fusion_qout0
+#define best_S17_Conv_8_fusion_qout0_OUT_SCALE	0.11812467770867968
+#define best_S17_Conv_8_fusion_qout0_OUT_QSCALE	121
+#define best_S17_Conv_8_fusion_qout0_OUT_QNORM	10
+#define best_S17_Conv_8_fusion_qout0_OUT_ZERO_POINT	70
+#define best_S17_Conv_8_fusion_qout0_Q	0
+// S18_Conv_10_weights
+#define best_S18_Conv_10_weights_OUT_SCALE	0.004287178162485361
+#define best_S18_Conv_10_weights_OUT_QSCALE	70
+#define best_S18_Conv_10_weights_OUT_QNORM	14
+#define best_S18_Conv_10_weights_OUT_ZERO_POINT	128
+#define best_S18_Conv_10_weights_Q	0
+// S19_constant_model_5_conv_bias
+#define best_S19_constant_model_5_conv_bias_OUT_SCALE	0.0002931838087761046
+#define best_S19_constant_model_5_conv_bias_OUT_QSCALE	77
+#define best_S19_constant_model_5_conv_bias_OUT_QNORM	18
+#define best_S19_constant_model_5_conv_bias_OUT_ZERO_POINT	0
+#define best_S19_constant_model_5_conv_bias_Q	0
+// S20_Conv_10_fusion
+#define best_S20_Conv_10_fusion_OUT_SCALE	0.11812467770867968
+#define best_S20_Conv_10_fusion_OUT_QSCALE	121
+#define best_S20_Conv_10_fusion_OUT_QNORM	10
+#define best_S20_Conv_10_fusion_OUT_ZERO_POINT	70
+#define best_S20_Conv_10_fusion_Q	0
+// S21_Concat_12
+#define best_S21_Concat_12_OUT_SCALE	0.11812467770867968
+#define best_S21_Concat_12_OUT_QSCALE	121
+#define best_S21_Concat_12_OUT_QNORM	10
+#define best_S21_Concat_12_OUT_ZERO_POINT	70
+#define best_S21_Concat_12_Q	0
+// S22_Conv_13_weights
+#define best_S22_Conv_13_weights_OUT_SCALE	0.004076966550201178
+#define best_S22_Conv_13_weights_OUT_QSCALE	67
+#define best_S22_Conv_13_weights_OUT_QNORM	14
+#define best_S22_Conv_13_weights_OUT_ZERO_POINT	128
+#define best_S22_Conv_13_weights_Q	0
+// S23_constant_model_7_conv_bias
+#define best_S23_constant_model_7_conv_bias_OUT_SCALE	0.0004815903597715817
+#define best_S23_constant_model_7_conv_bias_OUT_QSCALE	126
+#define best_S23_constant_model_7_conv_bias_OUT_QNORM	18
+#define best_S23_constant_model_7_conv_bias_OUT_ZERO_POINT	0
+#define best_S23_constant_model_7_conv_bias_Q	0
+// S24_Conv_13_fusion
+#define best_S24_Conv_13_fusion_OUT_SCALE	0.06207416478325339
+#define best_S24_Conv_13_fusion_OUT_QSCALE	127
+#define best_S24_Conv_13_fusion_OUT_QNORM	11
+#define best_S24_Conv_13_fusion_OUT_ZERO_POINT	49
+#define best_S24_Conv_13_fusion_Q	0
+// S25_Conv_16_weights
+#define best_S25_Conv_16_weights_OUT_SCALE	0.008269451558589935
+#define best_S25_Conv_16_weights_OUT_QSCALE	68
+#define best_S25_Conv_16_weights_OUT_QNORM	13
+#define best_S25_Conv_16_weights_OUT_ZERO_POINT	128
+#define best_S25_Conv_16_weights_Q	0
+// S26_constant_model_9_conv_bias
+#define best_S26_constant_model_9_conv_bias_OUT_SCALE	0.0005133192987150432
+#define best_S26_constant_model_9_conv_bias_OUT_QSCALE	67
+#define best_S26_constant_model_9_conv_bias_OUT_QNORM	17
+#define best_S26_constant_model_9_conv_bias_OUT_ZERO_POINT	0
+#define best_S26_constant_model_9_conv_bias_Q	0
+// S27_Conv_16_fusion
+#define best_S27_Conv_16_fusion_OUT_SCALE	0.06394553157560004
+#define best_S27_Conv_16_fusion_OUT_QSCALE	65
+#define best_S27_Conv_16_fusion_OUT_QNORM	10
+#define best_S27_Conv_16_fusion_OUT_ZERO_POINT	21
+#define best_S27_Conv_16_fusion_Q	0
+// S28_Conv_18_weights
+#define best_S28_Conv_18_weights_OUT_SCALE	0.004411663394421339
+#define best_S28_Conv_18_weights_OUT_QSCALE	72
+#define best_S28_Conv_18_weights_OUT_QNORM	14
+#define best_S28_Conv_18_weights_OUT_ZERO_POINT	128
+#define best_S28_Conv_18_weights_Q	0
+// S29_constant_model_10_conv_bias
+#define best_S29_constant_model_10_conv_bias_OUT_SCALE	0.00027385032051355717
+#define best_S29_constant_model_10_conv_bias_OUT_QSCALE	72
+#define best_S29_constant_model_10_conv_bias_OUT_QNORM	18
+#define best_S29_constant_model_10_conv_bias_OUT_ZERO_POINT	0
+#define best_S29_constant_model_10_conv_bias_Q	0
+// S30_Conv_18_fusion
+#define best_S30_Conv_18_fusion_OUT_SCALE	0.03853612179849662
+#define best_S30_Conv_18_fusion_OUT_QSCALE	79
+#define best_S30_Conv_18_fusion_OUT_QNORM	11
+#define best_S30_Conv_18_fusion_OUT_ZERO_POINT	28
+#define best_S30_Conv_18_fusion_Q	0
+// S31_Conv_18_fusion_qout0
+#define best_S31_Conv_18_fusion_qout0_OUT_SCALE	0.06394553157560004
+#define best_S31_Conv_18_fusion_qout0_OUT_QSCALE	65
+#define best_S31_Conv_18_fusion_qout0_OUT_QNORM	10
+#define best_S31_Conv_18_fusion_qout0_OUT_ZERO_POINT	21
+#define best_S31_Conv_18_fusion_qout0_Q	0
+// S32_Conv_20_weights
+#define best_S32_Conv_20_weights_OUT_SCALE	0.0025443006306886673
+#define best_S32_Conv_20_weights_OUT_QSCALE	83
+#define best_S32_Conv_20_weights_OUT_QNORM	15
+#define best_S32_Conv_20_weights_OUT_ZERO_POINT	128
+#define best_S32_Conv_20_weights_Q	0
+// S33_constant_model_11_conv_bias
+#define best_S33_constant_model_11_conv_bias_OUT_SCALE	9.804747899621025e-05
+#define best_S33_constant_model_11_conv_bias_OUT_QSCALE	103
+#define best_S33_constant_model_11_conv_bias_OUT_QNORM	20
+#define best_S33_constant_model_11_conv_bias_OUT_ZERO_POINT	0
+#define best_S33_constant_model_11_conv_bias_Q	0
+// S34_Conv_20_fusion
+#define best_S34_Conv_20_fusion_OUT_SCALE	0.043633067841623345
+#define best_S34_Conv_20_fusion_OUT_QSCALE	89
+#define best_S34_Conv_20_fusion_OUT_QNORM	11
+#define best_S34_Conv_20_fusion_OUT_ZERO_POINT	26
+#define best_S34_Conv_20_fusion_Q	0
+// S35_Conv_20_fusion_qout0
+#define best_S35_Conv_20_fusion_qout0_OUT_SCALE	0.06394553157560004
+#define best_S35_Conv_20_fusion_qout0_OUT_QSCALE	65
+#define best_S35_Conv_20_fusion_qout0_OUT_QNORM	10
+#define best_S35_Conv_20_fusion_qout0_OUT_ZERO_POINT	21
+#define best_S35_Conv_20_fusion_qout0_Q	0
+// S36_Conv_22_weights
+#define best_S36_Conv_22_weights_OUT_SCALE	0.006656648591160774
+#define best_S36_Conv_22_weights_OUT_QSCALE	109
+#define best_S36_Conv_22_weights_OUT_QNORM	14
+#define best_S36_Conv_22_weights_OUT_ZERO_POINT	128
+#define best_S36_Conv_22_weights_Q	0
+// S37_constant_model_12_conv_bias
+#define best_S37_constant_model_12_conv_bias_OUT_SCALE	0.0002904499995759645
+#define best_S37_constant_model_12_conv_bias_OUT_QSCALE	76
+#define best_S37_constant_model_12_conv_bias_OUT_QNORM	18
+#define best_S37_constant_model_12_conv_bias_OUT_ZERO_POINT	0
+#define best_S37_constant_model_12_conv_bias_Q	0
+// S38_Conv_22_fusion
+#define best_S38_Conv_22_fusion_OUT_SCALE	0.06394553157560004
+#define best_S38_Conv_22_fusion_OUT_QSCALE	65
+#define best_S38_Conv_22_fusion_OUT_QNORM	10
+#define best_S38_Conv_22_fusion_OUT_ZERO_POINT	21
+#define best_S38_Conv_22_fusion_Q	0
+// S39_Concat_24
+#define best_S39_Concat_24_OUT_SCALE	0.06394553157560004
+#define best_S39_Concat_24_OUT_QSCALE	65
+#define best_S39_Concat_24_OUT_QNORM	10
+#define best_S39_Concat_24_OUT_ZERO_POINT	21
+#define best_S39_Concat_24_Q	0
+// S40_Conv_25_weights
+#define best_S40_Conv_25_weights_OUT_SCALE	0.002570211188867688
+#define best_S40_Conv_25_weights_OUT_QSCALE	84
+#define best_S40_Conv_25_weights_OUT_QNORM	15
+#define best_S40_Conv_25_weights_OUT_ZERO_POINT	128
+#define best_S40_Conv_25_weights_Q	0
+// S41_constant_model_14_conv_bias
+#define best_S41_constant_model_14_conv_bias_OUT_SCALE	0.00016435352073369927
+#define best_S41_constant_model_14_conv_bias_OUT_QSCALE	86
+#define best_S41_constant_model_14_conv_bias_OUT_QNORM	19
+#define best_S41_constant_model_14_conv_bias_OUT_ZERO_POINT	0
+#define best_S41_constant_model_14_conv_bias_Q	0
+// S42_Conv_25_fusion
+#define best_S42_Conv_25_fusion_OUT_SCALE	0.04904304485695035
+#define best_S42_Conv_25_fusion_OUT_QSCALE	100
+#define best_S42_Conv_25_fusion_OUT_QNORM	11
+#define best_S42_Conv_25_fusion_OUT_ZERO_POINT	26
+#define best_S42_Conv_25_fusion_Q	0
+// S43_MaxPool_27
+#define best_S43_MaxPool_27_OUT_SCALE	0.04904304485695035
+#define best_S43_MaxPool_27_OUT_QSCALE	100
+#define best_S43_MaxPool_27_OUT_QNORM	11
+#define best_S43_MaxPool_27_OUT_ZERO_POINT	26
+#define best_S43_MaxPool_27_Q	0
+// S44_Conv_28_weights
+#define best_S44_Conv_28_weights_OUT_SCALE	0.004541843198239803
+#define best_S44_Conv_28_weights_OUT_QSCALE	74
+#define best_S44_Conv_28_weights_OUT_QNORM	14
+#define best_S44_Conv_28_weights_OUT_ZERO_POINT	128
+#define best_S44_Conv_28_weights_Q	0
+// S45_constant_model_16_conv_bias
+#define best_S45_constant_model_16_conv_bias_OUT_SCALE	0.00022274581970450953
+#define best_S45_constant_model_16_conv_bias_OUT_QSCALE	117
+#define best_S45_constant_model_16_conv_bias_OUT_QNORM	19
+#define best_S45_constant_model_16_conv_bias_OUT_ZERO_POINT	0
+#define best_S45_constant_model_16_conv_bias_Q	0
+// S46_Conv_28_fusion
+#define best_S46_Conv_28_fusion_OUT_SCALE	0.049378752958678315
+#define best_S46_Conv_28_fusion_OUT_QSCALE	101
+#define best_S46_Conv_28_fusion_OUT_QNORM	11
+#define best_S46_Conv_28_fusion_OUT_ZERO_POINT	25
+#define best_S46_Conv_28_fusion_Q	0
+// S47_Conv_30_weights
+#define best_S47_Conv_30_weights_OUT_SCALE	0.0046104746870696545
+#define best_S47_Conv_30_weights_OUT_QSCALE	76
+#define best_S47_Conv_30_weights_OUT_QNORM	14
+#define best_S47_Conv_30_weights_OUT_ZERO_POINT	128
+#define best_S47_Conv_30_weights_Q	0
+// S48_constant_model_17_conv_bias
+#define best_S48_constant_model_17_conv_bias_OUT_SCALE	0.00022611171688979121
+#define best_S48_constant_model_17_conv_bias_OUT_QSCALE	119
+#define best_S48_constant_model_17_conv_bias_OUT_QNORM	19
+#define best_S48_constant_model_17_conv_bias_OUT_ZERO_POINT	0
+#define best_S48_constant_model_17_conv_bias_Q	0
+// S49_Conv_30_fusion
+#define best_S49_Conv_30_fusion_OUT_SCALE	0.04738499814388799
+#define best_S49_Conv_30_fusion_OUT_QSCALE	97
+#define best_S49_Conv_30_fusion_OUT_QNORM	11
+#define best_S49_Conv_30_fusion_OUT_ZERO_POINT	20
+#define best_S49_Conv_30_fusion_Q	0
+// S50_Conv_30_fusion_qout0
+#define best_S50_Conv_30_fusion_qout0_OUT_SCALE	0.049378752958678315
+#define best_S50_Conv_30_fusion_qout0_OUT_QSCALE	101
+#define best_S50_Conv_30_fusion_qout0_OUT_QNORM	11
+#define best_S50_Conv_30_fusion_qout0_OUT_ZERO_POINT	25
+#define best_S50_Conv_30_fusion_qout0_Q	0
+// S51_Conv_32_weights
+#define best_S51_Conv_32_weights_OUT_SCALE	0.0037035816349089146
+#define best_S51_Conv_32_weights_OUT_QSCALE	121
+#define best_S51_Conv_32_weights_OUT_QNORM	15
+#define best_S51_Conv_32_weights_OUT_ZERO_POINT	128
+#define best_S51_Conv_32_weights_Q	0
+// S52_constant_model_18_conv_bias
+#define best_S52_constant_model_18_conv_bias_OUT_SCALE	0.00017549420889589656
+#define best_S52_constant_model_18_conv_bias_OUT_QSCALE	92
+#define best_S52_constant_model_18_conv_bias_OUT_QNORM	19
+#define best_S52_constant_model_18_conv_bias_OUT_ZERO_POINT	0
+#define best_S52_constant_model_18_conv_bias_Q	0
+// S53_Conv_32_fusion
+#define best_S53_Conv_32_fusion_OUT_SCALE	0.03412035446540982
+#define best_S53_Conv_32_fusion_OUT_QSCALE	70
+#define best_S53_Conv_32_fusion_OUT_QNORM	11
+#define best_S53_Conv_32_fusion_OUT_ZERO_POINT	28
+#define best_S53_Conv_32_fusion_Q	0
+// S54_Conv_32_fusion_qout0
+#define best_S54_Conv_32_fusion_qout0_OUT_SCALE	0.049378752958678315
+#define best_S54_Conv_32_fusion_qout0_OUT_QSCALE	101
+#define best_S54_Conv_32_fusion_qout0_OUT_QNORM	11
+#define best_S54_Conv_32_fusion_qout0_OUT_ZERO_POINT	25
+#define best_S54_Conv_32_fusion_qout0_Q	0
+// S55_Conv_34_weights
+#define best_S55_Conv_34_weights_OUT_SCALE	0.002749901730567217
+#define best_S55_Conv_34_weights_OUT_QSCALE	90
+#define best_S55_Conv_34_weights_OUT_QNORM	15
+#define best_S55_Conv_34_weights_OUT_ZERO_POINT	128
+#define best_S55_Conv_34_weights_Q	0
+// S56_constant_model_19_conv_bias
+#define best_S56_constant_model_19_conv_bias_OUT_SCALE	9.382762179199733e-05
+#define best_S56_constant_model_19_conv_bias_OUT_QSCALE	98
+#define best_S56_constant_model_19_conv_bias_OUT_QNORM	20
+#define best_S56_constant_model_19_conv_bias_OUT_ZERO_POINT	0
+#define best_S56_constant_model_19_conv_bias_Q	0
+// S57_Conv_34_fusion
+#define best_S57_Conv_34_fusion_OUT_SCALE	0.049378752958678315
+#define best_S57_Conv_34_fusion_OUT_QSCALE	101
+#define best_S57_Conv_34_fusion_OUT_QNORM	11
+#define best_S57_Conv_34_fusion_OUT_ZERO_POINT	25
+#define best_S57_Conv_34_fusion_Q	0
+// S58_Concat_36
+#define best_S58_Concat_36_OUT_SCALE	0.049378752958678315
+#define best_S58_Concat_36_OUT_QSCALE	101
+#define best_S58_Concat_36_OUT_QNORM	11
+#define best_S58_Concat_36_OUT_ZERO_POINT	25
+#define best_S58_Concat_36_Q	0
+// S59_Conv_37_weights
+#define best_S59_Conv_37_weights_OUT_SCALE	0.004995504394173622
+#define best_S59_Conv_37_weights_OUT_QSCALE	82
+#define best_S59_Conv_37_weights_OUT_QNORM	14
+#define best_S59_Conv_37_weights_OUT_ZERO_POINT	128
+#define best_S59_Conv_37_weights_Q	0
+// S60_constant_model_21_conv_bias
+#define best_S60_constant_model_21_conv_bias_OUT_SCALE	0.00024667177738389127
+#define best_S60_constant_model_21_conv_bias_OUT_QSCALE	65
+#define best_S60_constant_model_21_conv_bias_OUT_QNORM	18
+#define best_S60_constant_model_21_conv_bias_OUT_ZERO_POINT	0
+#define best_S60_constant_model_21_conv_bias_Q	0
+// S61_Conv_37_fusion
+#define best_S61_Conv_37_fusion_OUT_SCALE	0.042929702179104676
+#define best_S61_Conv_37_fusion_OUT_QSCALE	88
+#define best_S61_Conv_37_fusion_OUT_QNORM	11
+#define best_S61_Conv_37_fusion_OUT_ZERO_POINT	15
+#define best_S61_Conv_37_fusion_Q	0
+// S62_Conv_39_weights
+#define best_S62_Conv_39_weights_OUT_SCALE	0.004642465617507696
+#define best_S62_Conv_39_weights_OUT_QSCALE	76
+#define best_S62_Conv_39_weights_OUT_QNORM	14
+#define best_S62_Conv_39_weights_OUT_ZERO_POINT	128
+#define best_S62_Conv_39_weights_Q	0
+// S63_constant_model_22_conv_bias
+#define best_S63_constant_model_22_conv_bias_OUT_SCALE	0.00019929966633633868
+#define best_S63_constant_model_22_conv_bias_OUT_QSCALE	104
+#define best_S63_constant_model_22_conv_bias_OUT_QNORM	19
+#define best_S63_constant_model_22_conv_bias_OUT_ZERO_POINT	0
+#define best_S63_constant_model_22_conv_bias_Q	0
+// S64_Conv_39_fusion
+#define best_S64_Conv_39_fusion_OUT_SCALE	0.031047321534624285
+#define best_S64_Conv_39_fusion_OUT_QSCALE	127
+#define best_S64_Conv_39_fusion_OUT_QNORM	12
+#define best_S64_Conv_39_fusion_OUT_ZERO_POINT	26
+#define best_S64_Conv_39_fusion_Q	0
+// S65_Conv_41_weights
+#define best_S65_Conv_41_weights_OUT_SCALE	0.004848815035074949
+#define best_S65_Conv_41_weights_OUT_QSCALE	79
+#define best_S65_Conv_41_weights_OUT_QNORM	14
+#define best_S65_Conv_41_weights_OUT_ZERO_POINT	128
+#define best_S65_Conv_41_weights_Q	0
+// S66_constant_model_23_conv_bias
+#define best_S66_constant_model_23_conv_bias_OUT_SCALE	0.00020815818537733255
+#define best_S66_constant_model_23_conv_bias_OUT_QSCALE	109
+#define best_S66_constant_model_23_conv_bias_OUT_QNORM	19
+#define best_S66_constant_model_23_conv_bias_OUT_ZERO_POINT	0
+#define best_S66_constant_model_23_conv_bias_Q	0
+// S67_Conv_41_fusion
+#define best_S67_Conv_41_fusion_OUT_SCALE	0.026309965638553395
+#define best_S67_Conv_41_fusion_OUT_QSCALE	108
+#define best_S67_Conv_41_fusion_OUT_QNORM	12
+#define best_S67_Conv_41_fusion_OUT_ZERO_POINT	35
+#define best_S67_Conv_41_fusion_Q	0
+// S68_Conv_41_fusion_qout0
+#define best_S68_Conv_41_fusion_qout0_OUT_SCALE	0.04551878876573458
+#define best_S68_Conv_41_fusion_qout0_OUT_QSCALE	93
+#define best_S68_Conv_41_fusion_qout0_OUT_QNORM	11
+#define best_S68_Conv_41_fusion_qout0_OUT_ZERO_POINT	128
+#define best_S68_Conv_41_fusion_qout0_Q	0
+// S69_MaxPool_43
+#define best_S69_MaxPool_43_OUT_SCALE	0.04551878876573458
+#define best_S69_MaxPool_43_OUT_QSCALE	93
+#define best_S69_MaxPool_43_OUT_QNORM	11
+#define best_S69_MaxPool_43_OUT_ZERO_POINT	128
+#define best_S69_MaxPool_43_Q	0
+// S70_MaxPool_43_qout0
+#define best_S70_MaxPool_43_qout0_OUT_SCALE	0.045547440794101064
+#define best_S70_MaxPool_43_qout0_OUT_QSCALE	93
+#define best_S70_MaxPool_43_qout0_OUT_QNORM	11
+#define best_S70_MaxPool_43_qout0_OUT_ZERO_POINT	128
+#define best_S70_MaxPool_43_qout0_Q	0
+// S71_MaxPool_44
+#define best_S71_MaxPool_44_OUT_SCALE	0.04551878876573458
+#define best_S71_MaxPool_44_OUT_QSCALE	93
+#define best_S71_MaxPool_44_OUT_QNORM	11
+#define best_S71_MaxPool_44_OUT_ZERO_POINT	128
+#define best_S71_MaxPool_44_Q	0
+// S72_MaxPool_44_qout0
+#define best_S72_MaxPool_44_qout0_OUT_SCALE	0.045547440794101064
+#define best_S72_MaxPool_44_qout0_OUT_QSCALE	93
+#define best_S72_MaxPool_44_qout0_OUT_QNORM	11
+#define best_S72_MaxPool_44_qout0_OUT_ZERO_POINT	128
+#define best_S72_MaxPool_44_qout0_Q	0
+// S73_MaxPool_45
+#define best_S73_MaxPool_45_OUT_SCALE	0.04551878876573458
+#define best_S73_MaxPool_45_OUT_QSCALE	93
+#define best_S73_MaxPool_45_OUT_QNORM	11
+#define best_S73_MaxPool_45_OUT_ZERO_POINT	128
+#define best_S73_MaxPool_45_Q	0
+// S74_MaxPool_45_qout0
+#define best_S74_MaxPool_45_qout0_OUT_SCALE	0.045547440794101064
+#define best_S74_MaxPool_45_qout0_OUT_QSCALE	93
+#define best_S74_MaxPool_45_qout0_OUT_QNORM	11
+#define best_S74_MaxPool_45_qout0_OUT_ZERO_POINT	128
+#define best_S74_MaxPool_45_qout0_Q	0
+// S75_Conv_41_fusion_qout0_0
+#define best_S75_Conv_41_fusion_qout0_0_OUT_SCALE	0.045547440794101064
+#define best_S75_Conv_41_fusion_qout0_0_OUT_QSCALE	93
+#define best_S75_Conv_41_fusion_qout0_0_OUT_QNORM	11
+#define best_S75_Conv_41_fusion_qout0_0_OUT_ZERO_POINT	128
+#define best_S75_Conv_41_fusion_qout0_0_Q	0
+// S76_Concat_46
+#define best_S76_Concat_46_OUT_SCALE	0.045547440794101064
+#define best_S76_Concat_46_OUT_QSCALE	93
+#define best_S76_Concat_46_OUT_QNORM	11
+#define best_S76_Concat_46_OUT_ZERO_POINT	128
+#define best_S76_Concat_46_Q	0
+// S77_Conv_47_weights
+#define best_S77_Conv_47_weights_OUT_SCALE	0.0034405614715069532
+#define best_S77_Conv_47_weights_OUT_QSCALE	113
+#define best_S77_Conv_47_weights_OUT_QNORM	15
+#define best_S77_Conv_47_weights_OUT_ZERO_POINT	128
+#define best_S77_Conv_47_weights_Q	0
+// S78_constant_model_28_conv_bias
+#define best_S78_constant_model_28_conv_bias_OUT_SCALE	0.0001567087699219282
+#define best_S78_constant_model_28_conv_bias_OUT_QSCALE	82
+#define best_S78_constant_model_28_conv_bias_OUT_QNORM	19
+#define best_S78_constant_model_28_conv_bias_OUT_ZERO_POINT	0
+#define best_S78_constant_model_28_conv_bias_Q	0
+// S79_Conv_47_fusion
+#define best_S79_Conv_47_fusion_OUT_SCALE	0.031047321534624285
+#define best_S79_Conv_47_fusion_OUT_QSCALE	127
+#define best_S79_Conv_47_fusion_OUT_QNORM	12
+#define best_S79_Conv_47_fusion_OUT_ZERO_POINT	26
+#define best_S79_Conv_47_fusion_Q	0
+// S80_Concat_49
+#define best_S80_Concat_49_OUT_SCALE	0.031047321534624285
+#define best_S80_Concat_49_OUT_QSCALE	127
+#define best_S80_Concat_49_OUT_QNORM	12
+#define best_S80_Concat_49_OUT_ZERO_POINT	26
+#define best_S80_Concat_49_Q	0
+// S81_Conv_50_weights
+#define best_S81_Conv_50_weights_OUT_SCALE	0.004403071943670511
+#define best_S81_Conv_50_weights_OUT_QSCALE	72
+#define best_S81_Conv_50_weights_OUT_QNORM	14
+#define best_S81_Conv_50_weights_OUT_ZERO_POINT	128
+#define best_S81_Conv_50_weights_Q	0
+// S82_constant_model_30_conv_bias
+#define best_S82_constant_model_30_conv_bias_OUT_SCALE	0.00013670359037522148
+#define best_S82_constant_model_30_conv_bias_OUT_QSCALE	72
+#define best_S82_constant_model_30_conv_bias_OUT_QNORM	19
+#define best_S82_constant_model_30_conv_bias_OUT_ZERO_POINT	0
+#define best_S82_constant_model_30_conv_bias_Q	0
+// S83_Conv_50_fusion
+#define best_S83_Conv_50_fusion_OUT_SCALE	0.02187240941851747
+#define best_S83_Conv_50_fusion_OUT_QSCALE	90
+#define best_S83_Conv_50_fusion_OUT_QNORM	12
+#define best_S83_Conv_50_fusion_OUT_ZERO_POINT	41
+#define best_S83_Conv_50_fusion_Q	0
+// S84_Conv_50_fusion_qout0
+#define best_S84_Conv_50_fusion_qout0_OUT_SCALE	0.03957178171943216
+#define best_S84_Conv_50_fusion_qout0_OUT_QSCALE	81
+#define best_S84_Conv_50_fusion_qout0_OUT_QNORM	11
+#define best_S84_Conv_50_fusion_qout0_OUT_ZERO_POINT	44
+#define best_S84_Conv_50_fusion_qout0_Q	0
+// S85_Conv_52_weights
+#define best_S85_Conv_52_weights_OUT_SCALE	0.005450452212244272
+#define best_S85_Conv_52_weights_OUT_QSCALE	89
+#define best_S85_Conv_52_weights_OUT_QNORM	14
+#define best_S85_Conv_52_weights_OUT_ZERO_POINT	128
+#define best_S85_Conv_52_weights_Q	0
+// S86_constant_model_31_conv_bias
+#define best_S86_constant_model_31_conv_bias_OUT_SCALE	0.000119214522302271
+#define best_S86_constant_model_31_conv_bias_OUT_QSCALE	125
+#define best_S86_constant_model_31_conv_bias_OUT_QNORM	20
+#define best_S86_constant_model_31_conv_bias_OUT_ZERO_POINT	0
+#define best_S86_constant_model_31_conv_bias_Q	0
+// S87_Conv_52_fusion
+#define best_S87_Conv_52_fusion_OUT_SCALE	0.033820439203112736
+#define best_S87_Conv_52_fusion_OUT_QSCALE	69
+#define best_S87_Conv_52_fusion_OUT_QNORM	11
+#define best_S87_Conv_52_fusion_OUT_ZERO_POINT	13
+#define best_S87_Conv_52_fusion_Q	0
+// S88_Conv_52_fusion_trans_out0
+#define best_S88_Conv_52_fusion_trans_out0_OUT_SCALE	0.033820439203112736
+#define best_S88_Conv_52_fusion_trans_out0_OUT_QSCALE	69
+#define best_S88_Conv_52_fusion_trans_out0_OUT_QNORM	11
+#define best_S88_Conv_52_fusion_trans_out0_OUT_ZERO_POINT	13
+#define best_S88_Conv_52_fusion_trans_out0_Q	0
+// S89_Resize_55
+#define best_S89_Resize_55_OUT_SCALE	0.033820439203112736
+#define best_S89_Resize_55_OUT_QSCALE	69
+#define best_S89_Resize_55_OUT_QNORM	11
+#define best_S89_Resize_55_OUT_ZERO_POINT	13
+#define best_S89_Resize_55_Q	0
+// S90_Resize_55_trans
+#define best_S90_Resize_55_trans_OUT_SCALE	0.033820439203112736
+#define best_S90_Resize_55_trans_OUT_QSCALE	69
+#define best_S90_Resize_55_trans_OUT_QNORM	11
+#define best_S90_Resize_55_trans_OUT_ZERO_POINT	13
+#define best_S90_Resize_55_trans_Q	0
+// S91_Conv_56_weights
+#define best_S91_Conv_56_weights_OUT_SCALE	0.0029136803932487965
+#define best_S91_Conv_56_weights_OUT_QSCALE	95
+#define best_S91_Conv_56_weights_OUT_QNORM	15
+#define best_S91_Conv_56_weights_OUT_ZERO_POINT	128
+#define best_S91_Conv_56_weights_Q	0
+// S92_constant_model_33_conv_bias
+#define best_S92_constant_model_33_conv_bias_OUT_SCALE	0.00014289575822491746
+#define best_S92_constant_model_33_conv_bias_OUT_QSCALE	75
+#define best_S92_constant_model_33_conv_bias_OUT_QNORM	19
+#define best_S92_constant_model_33_conv_bias_OUT_ZERO_POINT	0
+#define best_S92_constant_model_33_conv_bias_Q	0
+// S93_Conv_56_fusion
+#define best_S93_Conv_56_fusion_OUT_SCALE	0.033820439203112736
+#define best_S93_Conv_56_fusion_OUT_QSCALE	69
+#define best_S93_Conv_56_fusion_OUT_QNORM	11
+#define best_S93_Conv_56_fusion_OUT_ZERO_POINT	13
+#define best_S93_Conv_56_fusion_Q	0
+// S94_Concat_58
+#define best_S94_Concat_58_OUT_SCALE	0.033820439203112736
+#define best_S94_Concat_58_OUT_QSCALE	69
+#define best_S94_Concat_58_OUT_QNORM	11
+#define best_S94_Concat_58_OUT_ZERO_POINT	13
+#define best_S94_Concat_58_Q	0
+// S95_Conv_59_weights
+#define best_S95_Conv_59_weights_OUT_SCALE	0.0060854721814394
+#define best_S95_Conv_59_weights_OUT_QSCALE	100
+#define best_S95_Conv_59_weights_OUT_QNORM	14
+#define best_S95_Conv_59_weights_OUT_ZERO_POINT	128
+#define best_S95_Conv_59_weights_Q	0
+// S96_constant_model_35_conv_bias
+#define best_S96_constant_model_35_conv_bias_OUT_SCALE	0.00020581334193460506
+#define best_S96_constant_model_35_conv_bias_OUT_QSCALE	108
+#define best_S96_constant_model_35_conv_bias_OUT_QNORM	19
+#define best_S96_constant_model_35_conv_bias_OUT_ZERO_POINT	0
+#define best_S96_constant_model_35_conv_bias_Q	0
+// S97_Conv_59_fusion
+#define best_S97_Conv_59_fusion_OUT_SCALE	0.04083362186656279
+#define best_S97_Conv_59_fusion_OUT_QSCALE	84
+#define best_S97_Conv_59_fusion_OUT_QNORM	11
+#define best_S97_Conv_59_fusion_OUT_ZERO_POINT	30
+#define best_S97_Conv_59_fusion_Q	0
+// S98_Conv_61_weights
+#define best_S98_Conv_61_weights_OUT_SCALE	0.0026878253556787968
+#define best_S98_Conv_61_weights_OUT_QSCALE	88
+#define best_S98_Conv_61_weights_OUT_QNORM	15
+#define best_S98_Conv_61_weights_OUT_ZERO_POINT	128
+#define best_S98_Conv_61_weights_Q	0
+// S99_constant_model_36_conv_bias
+#define best_S99_constant_model_36_conv_bias_OUT_SCALE	9.090343403031961e-05
+#define best_S99_constant_model_36_conv_bias_OUT_QSCALE	95
+#define best_S99_constant_model_36_conv_bias_OUT_QNORM	20
+#define best_S99_constant_model_36_conv_bias_OUT_ZERO_POINT	0
+#define best_S99_constant_model_36_conv_bias_Q	0
+// S100_Conv_61_fusion
+#define best_S100_Conv_61_fusion_OUT_SCALE	0.021793408837972903
+#define best_S100_Conv_61_fusion_OUT_QSCALE	89
+#define best_S100_Conv_61_fusion_OUT_QNORM	12
+#define best_S100_Conv_61_fusion_OUT_ZERO_POINT	22
+#define best_S100_Conv_61_fusion_Q	0
+// S101_Conv_61_fusion_qout0
+#define best_S101_Conv_61_fusion_qout0_OUT_SCALE	0.04083362186656279
+#define best_S101_Conv_61_fusion_qout0_OUT_QSCALE	84
+#define best_S101_Conv_61_fusion_qout0_OUT_QNORM	11
+#define best_S101_Conv_61_fusion_qout0_OUT_ZERO_POINT	30
+#define best_S101_Conv_61_fusion_qout0_Q	0
+// S102_Conv_63_weights
+#define best_S102_Conv_63_weights_OUT_SCALE	0.002364939544349909
+#define best_S102_Conv_63_weights_OUT_QSCALE	77
+#define best_S102_Conv_63_weights_OUT_QNORM	15
+#define best_S102_Conv_63_weights_OUT_ZERO_POINT	128
+#define best_S102_Conv_63_weights_Q	0
+// S103_constant_model_37_conv_bias
+#define best_S103_constant_model_37_conv_bias_OUT_SCALE	5.1540094367106913e-05
+#define best_S103_constant_model_37_conv_bias_OUT_QSCALE	108
+#define best_S103_constant_model_37_conv_bias_OUT_QNORM	21
+#define best_S103_constant_model_37_conv_bias_OUT_ZERO_POINT	0
+#define best_S103_constant_model_37_conv_bias_Q	0
+// S104_Conv_63_fusion
+#define best_S104_Conv_63_fusion_OUT_SCALE	0.031155926573510264
+#define best_S104_Conv_63_fusion_OUT_QSCALE	64
+#define best_S104_Conv_63_fusion_OUT_QNORM	13
+#define best_S104_Conv_63_fusion_OUT_ZERO_POINT	28
+#define best_S104_Conv_63_fusion_Q	0
+// S105_Conv_63_fusion_qout0
+#define best_S105_Conv_63_fusion_qout0_OUT_SCALE	0.04083362186656279
+#define best_S105_Conv_63_fusion_qout0_OUT_QSCALE	84
+#define best_S105_Conv_63_fusion_qout0_OUT_QNORM	11
+#define best_S105_Conv_63_fusion_qout0_OUT_ZERO_POINT	30
+#define best_S105_Conv_63_fusion_qout0_Q	0
+// S106_Conv_65_weights
+#define best_S106_Conv_65_weights_OUT_SCALE	0.00317022274248302
+#define best_S106_Conv_65_weights_OUT_QSCALE	104
+#define best_S106_Conv_65_weights_OUT_QNORM	15
+#define best_S106_Conv_65_weights_OUT_ZERO_POINT	128
+#define best_S106_Conv_65_weights_Q	0
+// S107_constant_model_38_conv_bias
+#define best_S107_constant_model_38_conv_bias_OUT_SCALE	9.87712269864733e-05
+#define best_S107_constant_model_38_conv_bias_OUT_QSCALE	104
+#define best_S107_constant_model_38_conv_bias_OUT_QNORM	20
+#define best_S107_constant_model_38_conv_bias_OUT_ZERO_POINT	0
+#define best_S107_constant_model_38_conv_bias_Q	0
+// S108_Conv_65_fusion
+#define best_S108_Conv_65_fusion_OUT_SCALE	0.04083362186656279
+#define best_S108_Conv_65_fusion_OUT_QSCALE	84
+#define best_S108_Conv_65_fusion_OUT_QNORM	11
+#define best_S108_Conv_65_fusion_OUT_ZERO_POINT	30
+#define best_S108_Conv_65_fusion_Q	0
+// S109_Concat_67
+#define best_S109_Concat_67_OUT_SCALE	0.04083362186656279
+#define best_S109_Concat_67_OUT_QSCALE	84
+#define best_S109_Concat_67_OUT_QNORM	11
+#define best_S109_Concat_67_OUT_ZERO_POINT	30
+#define best_S109_Concat_67_Q	0
+// S110_Conv_68_weights
+#define best_S110_Conv_68_weights_OUT_SCALE	0.0051248264499008656
+#define best_S110_Conv_68_weights_OUT_QSCALE	84
+#define best_S110_Conv_68_weights_OUT_QNORM	14
+#define best_S110_Conv_68_weights_OUT_ZERO_POINT	128
+#define best_S110_Conv_68_weights_Q	0
+// S111_constant_model_40_conv_bias
+#define best_S111_constant_model_40_conv_bias_OUT_SCALE	0.00020926522538701134
+#define best_S111_constant_model_40_conv_bias_OUT_QSCALE	110
+#define best_S111_constant_model_40_conv_bias_OUT_QNORM	19
+#define best_S111_constant_model_40_conv_bias_OUT_ZERO_POINT	0
+#define best_S111_constant_model_40_conv_bias_Q	0
+// S112_Conv_68_fusion
+#define best_S112_Conv_68_fusion_OUT_SCALE	0.04575756016899558
+#define best_S112_Conv_68_fusion_OUT_QSCALE	94
+#define best_S112_Conv_68_fusion_OUT_QNORM	11
+#define best_S112_Conv_68_fusion_OUT_ZERO_POINT	26
+#define best_S112_Conv_68_fusion_Q	0
+// S113_Conv_70_weights
+#define best_S113_Conv_70_weights_OUT_SCALE	0.0014065344585105777
+#define best_S113_Conv_70_weights_OUT_QSCALE	92
+#define best_S113_Conv_70_weights_OUT_QNORM	16
+#define best_S113_Conv_70_weights_OUT_ZERO_POINT	128
+#define best_S113_Conv_70_weights_Q	0
+// S114_constant_model_41_conv_bias
+#define best_S114_constant_model_41_conv_bias_OUT_SCALE	6.435958511506337e-05
+#define best_S114_constant_model_41_conv_bias_OUT_QSCALE	67
+#define best_S114_constant_model_41_conv_bias_OUT_QNORM	20
+#define best_S114_constant_model_41_conv_bias_OUT_ZERO_POINT	0
+#define best_S114_constant_model_41_conv_bias_Q	0
+// S115_Conv_70_fusion
+#define best_S115_Conv_70_fusion_OUT_SCALE	0.03957178171943216
+#define best_S115_Conv_70_fusion_OUT_QSCALE	81
+#define best_S115_Conv_70_fusion_OUT_QNORM	11
+#define best_S115_Conv_70_fusion_OUT_ZERO_POINT	44
+#define best_S115_Conv_70_fusion_Q	0
+// S116_Concat_72
+#define best_S116_Concat_72_OUT_SCALE	0.03957178171943216
+#define best_S116_Concat_72_OUT_QSCALE	81
+#define best_S116_Concat_72_OUT_QNORM	11
+#define best_S116_Concat_72_OUT_ZERO_POINT	44
+#define best_S116_Concat_72_Q	0
+// S117_Conv_73_weights
+#define best_S117_Conv_73_weights_OUT_SCALE	0.004097153898328543
+#define best_S117_Conv_73_weights_OUT_QSCALE	67
+#define best_S117_Conv_73_weights_OUT_QNORM	14
+#define best_S117_Conv_73_weights_OUT_ZERO_POINT	128
+#define best_S117_Conv_73_weights_Q	0
+// S118_constant_model_43_conv_bias
+#define best_S118_constant_model_43_conv_bias_OUT_SCALE	0.00016213167973557765
+#define best_S118_constant_model_43_conv_bias_OUT_QSCALE	85
+#define best_S118_constant_model_43_conv_bias_OUT_QNORM	19
+#define best_S118_constant_model_43_conv_bias_OUT_ZERO_POINT	0
+#define best_S118_constant_model_43_conv_bias_Q	0
+// S119_Conv_73_fusion
+#define best_S119_Conv_73_fusion_OUT_SCALE	0.04143909122429642
+#define best_S119_Conv_73_fusion_OUT_QSCALE	85
+#define best_S119_Conv_73_fusion_OUT_QNORM	11
+#define best_S119_Conv_73_fusion_OUT_ZERO_POINT	22
+#define best_S119_Conv_73_fusion_Q	0
+// S120_Conv_75_weights
+#define best_S120_Conv_75_weights_OUT_SCALE	0.0025024551432579756
+#define best_S120_Conv_75_weights_OUT_QSCALE	82
+#define best_S120_Conv_75_weights_OUT_QNORM	15
+#define best_S120_Conv_75_weights_OUT_ZERO_POINT	128
+#define best_S120_Conv_75_weights_Q	0
+// S121_constant_model_44_conv_bias
+#define best_S121_constant_model_44_conv_bias_OUT_SCALE	9.902660869167494e-05
+#define best_S121_constant_model_44_conv_bias_OUT_QSCALE	104
+#define best_S121_constant_model_44_conv_bias_OUT_QNORM	20
+#define best_S121_constant_model_44_conv_bias_OUT_ZERO_POINT	0
+#define best_S121_constant_model_44_conv_bias_Q	0
+// S122_Conv_75_fusion
+#define best_S122_Conv_75_fusion_OUT_SCALE	0.022045872024461333
+#define best_S122_Conv_75_fusion_OUT_QSCALE	90
+#define best_S122_Conv_75_fusion_OUT_QNORM	12
+#define best_S122_Conv_75_fusion_OUT_ZERO_POINT	33
+#define best_S122_Conv_75_fusion_Q	0
+// S123_Conv_75_fusion_qout0
+#define best_S123_Conv_75_fusion_qout0_OUT_SCALE	0.04143909122429642
+#define best_S123_Conv_75_fusion_qout0_OUT_QSCALE	85
+#define best_S123_Conv_75_fusion_qout0_OUT_QNORM	11
+#define best_S123_Conv_75_fusion_qout0_OUT_ZERO_POINT	22
+#define best_S123_Conv_75_fusion_qout0_Q	0
+// S124_Conv_77_weights
+#define best_S124_Conv_77_weights_OUT_SCALE	0.004200193099677563
+#define best_S124_Conv_77_weights_OUT_QSCALE	69
+#define best_S124_Conv_77_weights_OUT_QNORM	14
+#define best_S124_Conv_77_weights_OUT_ZERO_POINT	128
+#define best_S124_Conv_77_weights_Q	0
+// S125_constant_model_45_conv_bias
+#define best_S125_constant_model_45_conv_bias_OUT_SCALE	9.259691955351712e-05
+#define best_S125_constant_model_45_conv_bias_OUT_QSCALE	97
+#define best_S125_constant_model_45_conv_bias_OUT_QNORM	20
+#define best_S125_constant_model_45_conv_bias_OUT_ZERO_POINT	0
+#define best_S125_constant_model_45_conv_bias_Q	0
+// S126_Conv_77_fusion
+#define best_S126_Conv_77_fusion_OUT_SCALE	0.02395016317274056
+#define best_S126_Conv_77_fusion_OUT_QSCALE	98
+#define best_S126_Conv_77_fusion_OUT_QNORM	12
+#define best_S126_Conv_77_fusion_OUT_ZERO_POINT	20
+#define best_S126_Conv_77_fusion_Q	0
+// S127_Conv_77_fusion_qout0
+#define best_S127_Conv_77_fusion_qout0_OUT_SCALE	0.04143909122429642
+#define best_S127_Conv_77_fusion_qout0_OUT_QSCALE	85
+#define best_S127_Conv_77_fusion_qout0_OUT_QNORM	11
+#define best_S127_Conv_77_fusion_qout0_OUT_ZERO_POINT	22
+#define best_S127_Conv_77_fusion_qout0_Q	0
+// S128_Conv_79_weights
+#define best_S128_Conv_79_weights_OUT_SCALE	0.004745328798890114
+#define best_S128_Conv_79_weights_OUT_QSCALE	78
+#define best_S128_Conv_79_weights_OUT_QNORM	14
+#define best_S128_Conv_79_weights_OUT_ZERO_POINT	128
+#define best_S128_Conv_79_weights_Q	0
+// S129_constant_model_46_conv_bias
+#define best_S129_constant_model_46_conv_bias_OUT_SCALE	0.00011365139904172321
+#define best_S129_constant_model_46_conv_bias_OUT_QSCALE	119
+#define best_S129_constant_model_46_conv_bias_OUT_QNORM	20
+#define best_S129_constant_model_46_conv_bias_OUT_ZERO_POINT	0
+#define best_S129_constant_model_46_conv_bias_Q	0
+// S130_Conv_79_fusion
+#define best_S130_Conv_79_fusion_OUT_SCALE	0.04143909122429642
+#define best_S130_Conv_79_fusion_OUT_QSCALE	85
+#define best_S130_Conv_79_fusion_OUT_QNORM	11
+#define best_S130_Conv_79_fusion_OUT_ZERO_POINT	22
+#define best_S130_Conv_79_fusion_Q	0
+// S131_Concat_81
+#define best_S131_Concat_81_OUT_SCALE	0.04143909122429642
+#define best_S131_Concat_81_OUT_QSCALE	85
+#define best_S131_Concat_81_OUT_QNORM	11
+#define best_S131_Concat_81_OUT_ZERO_POINT	22
+#define best_S131_Concat_81_Q	0
+// S132_Conv_82_weights
+#define best_S132_Conv_82_weights_OUT_SCALE	0.004425883758813143
+#define best_S132_Conv_82_weights_OUT_QSCALE	73
+#define best_S132_Conv_82_weights_OUT_QNORM	14
+#define best_S132_Conv_82_weights_OUT_ZERO_POINT	128
+#define best_S132_Conv_82_weights_Q	0
+// S133_constant_model_48_conv_bias
+#define best_S133_constant_model_48_conv_bias_OUT_SCALE	0.00018340460082958974
+#define best_S133_constant_model_48_conv_bias_OUT_QSCALE	96
+#define best_S133_constant_model_48_conv_bias_OUT_QNORM	19
+#define best_S133_constant_model_48_conv_bias_OUT_ZERO_POINT	0
+#define best_S133_constant_model_48_conv_bias_Q	0
+// S134_Conv_82_fusion
+#define best_S134_Conv_82_fusion_OUT_SCALE	0.0361881272465575
+#define best_S134_Conv_82_fusion_OUT_QSCALE	74
+#define best_S134_Conv_82_fusion_OUT_QNORM	11
+#define best_S134_Conv_82_fusion_OUT_ZERO_POINT	27
+#define best_S134_Conv_82_fusion_Q	0
+// S135_Conv_84_weights
+#define best_S135_Conv_84_weights_OUT_SCALE	0.0007608120795339346
+#define best_S135_Conv_84_weights_OUT_QSCALE	100
+#define best_S135_Conv_84_weights_OUT_QNORM	17
+#define best_S135_Conv_84_weights_OUT_ZERO_POINT	128
+#define best_S135_Conv_84_weights_Q	0
+// S136_constant_model_49_conv_bias
+#define best_S136_constant_model_49_conv_bias_OUT_SCALE	2.753236434489205e-05
+#define best_S136_constant_model_49_conv_bias_OUT_QSCALE	115
+#define best_S136_constant_model_49_conv_bias_OUT_QNORM	22
+#define best_S136_constant_model_49_conv_bias_OUT_ZERO_POINT	0
+#define best_S136_constant_model_49_conv_bias_Q	0
+// S137_Conv_84_fusion
+#define best_S137_Conv_84_fusion_OUT_SCALE	0.0269911995121077
+#define best_S137_Conv_84_fusion_OUT_QSCALE	111
+#define best_S137_Conv_84_fusion_OUT_QNORM	12
+#define best_S137_Conv_84_fusion_OUT_ZERO_POINT	25
+#define best_S137_Conv_84_fusion_Q	0
+// S138_Conv_86_weights
+#define best_S138_Conv_86_weights_OUT_SCALE	0.011958853341639042
+#define best_S138_Conv_86_weights_OUT_QSCALE	98
+#define best_S138_Conv_86_weights_OUT_QNORM	13
+#define best_S138_Conv_86_weights_OUT_ZERO_POINT	128
+#define best_S138_Conv_86_weights_Q	0
+// S139_constant_model_50_conv_bias
+#define best_S139_constant_model_50_conv_bias_OUT_SCALE	0.00032278379648021527
+#define best_S139_constant_model_50_conv_bias_OUT_QSCALE	85
+#define best_S139_constant_model_50_conv_bias_OUT_QNORM	18
+#define best_S139_constant_model_50_conv_bias_OUT_ZERO_POINT	0
+#define best_S139_constant_model_50_conv_bias_Q	0
+// S140_Conv_86_fusion
+#define best_S140_Conv_86_fusion_OUT_SCALE	0.024656759034391094
+#define best_S140_Conv_86_fusion_OUT_QSCALE	101
+#define best_S140_Conv_86_fusion_OUT_QNORM	12
+#define best_S140_Conv_86_fusion_OUT_ZERO_POINT	45
+#define best_S140_Conv_86_fusion_Q	0
+// S141_Conv_88_weights
+#define best_S141_Conv_88_weights_OUT_SCALE	0.0042403461411595345
+#define best_S141_Conv_88_weights_OUT_QSCALE	69
+#define best_S141_Conv_88_weights_OUT_QNORM	14
+#define best_S141_Conv_88_weights_OUT_ZERO_POINT	128
+#define best_S141_Conv_88_weights_Q	0
+// S142_constant_model_51_conv_bias
+#define best_S142_constant_model_51_conv_bias_OUT_SCALE	0.000114452028696433
+#define best_S142_constant_model_51_conv_bias_OUT_QSCALE	120
+#define best_S142_constant_model_51_conv_bias_OUT_QNORM	20
+#define best_S142_constant_model_51_conv_bias_OUT_ZERO_POINT	0
+#define best_S142_constant_model_51_conv_bias_Q	0
+// S143_Conv_88_fusion
+#define best_S143_Conv_88_fusion_OUT_SCALE	0.019279156011693617
+#define best_S143_Conv_88_fusion_OUT_QSCALE	79
+#define best_S143_Conv_88_fusion_OUT_QNORM	12
+#define best_S143_Conv_88_fusion_OUT_ZERO_POINT	35
+#define best_S143_Conv_88_fusion_Q	0
+// S144_Conv_88_fusion_qout0
+#define best_S144_Conv_88_fusion_qout0_OUT_SCALE	0.024656759034391094
+#define best_S144_Conv_88_fusion_qout0_OUT_QSCALE	101
+#define best_S144_Conv_88_fusion_qout0_OUT_QNORM	12
+#define best_S144_Conv_88_fusion_qout0_OUT_ZERO_POINT	45
+#define best_S144_Conv_88_fusion_qout0_Q	0
+// S145_Conv_90_weights
+#define best_S145_Conv_90_weights_OUT_SCALE	0.006908436305820942
+#define best_S145_Conv_90_weights_OUT_QSCALE	113
+#define best_S145_Conv_90_weights_OUT_QNORM	14
+#define best_S145_Conv_90_weights_OUT_ZERO_POINT	128
+#define best_S145_Conv_90_weights_Q	0
+// S146_constant_model_52_conv_bias
+#define best_S146_constant_model_52_conv_bias_OUT_SCALE	0.00013318882133677026
+#define best_S146_constant_model_52_conv_bias_OUT_QSCALE	70
+#define best_S146_constant_model_52_conv_bias_OUT_QNORM	19
+#define best_S146_constant_model_52_conv_bias_OUT_ZERO_POINT	0
+#define best_S146_constant_model_52_conv_bias_Q	0
+// S147_Conv_90_fusion
+#define best_S147_Conv_90_fusion_OUT_SCALE	0.02236786309410544
+#define best_S147_Conv_90_fusion_OUT_QSCALE	92
+#define best_S147_Conv_90_fusion_OUT_QNORM	12
+#define best_S147_Conv_90_fusion_OUT_ZERO_POINT	24
+#define best_S147_Conv_90_fusion_Q	0
+// S148_Conv_90_fusion_qout0
+#define best_S148_Conv_90_fusion_qout0_OUT_SCALE	0.024656759034391094
+#define best_S148_Conv_90_fusion_qout0_OUT_QSCALE	101
+#define best_S148_Conv_90_fusion_qout0_OUT_QNORM	12
+#define best_S148_Conv_90_fusion_qout0_OUT_ZERO_POINT	45
+#define best_S148_Conv_90_fusion_qout0_Q	0
+// S149_Conv_92_weights
+#define best_S149_Conv_92_weights_OUT_SCALE	0.00486563378944993
+#define best_S149_Conv_92_weights_OUT_QSCALE	80
+#define best_S149_Conv_92_weights_OUT_QNORM	14
+#define best_S149_Conv_92_weights_OUT_ZERO_POINT	128
+#define best_S149_Conv_92_weights_Q	0
+// S150_constant_model_53_conv_bias
+#define best_S150_constant_model_53_conv_bias_OUT_SCALE	0.0001088338304684695
+#define best_S150_constant_model_53_conv_bias_OUT_QSCALE	114
+#define best_S150_constant_model_53_conv_bias_OUT_QNORM	20
+#define best_S150_constant_model_53_conv_bias_OUT_ZERO_POINT	0
+#define best_S150_constant_model_53_conv_bias_Q	0
+// S151_Conv_92_fusion
+#define best_S151_Conv_92_fusion_OUT_SCALE	0.024656759034391094
+#define best_S151_Conv_92_fusion_OUT_QSCALE	101
+#define best_S151_Conv_92_fusion_OUT_QNORM	12
+#define best_S151_Conv_92_fusion_OUT_ZERO_POINT	45
+#define best_S151_Conv_92_fusion_Q	0
+// S152_Concat_94
+#define best_S152_Concat_94_OUT_SCALE	0.024656759034391094
+#define best_S152_Concat_94_OUT_QSCALE	101
+#define best_S152_Concat_94_OUT_QNORM	12
+#define best_S152_Concat_94_OUT_ZERO_POINT	45
+#define best_S152_Concat_94_Q	0
+// S153_Conv_95_weights
+#define best_S153_Conv_95_weights_OUT_SCALE	0.0015052711823955178
+#define best_S153_Conv_95_weights_OUT_QSCALE	99
+#define best_S153_Conv_95_weights_OUT_QNORM	16
+#define best_S153_Conv_95_weights_OUT_ZERO_POINT	128
+#define best_S153_Conv_95_weights_Q	0
+// S154_constant_model_55_conv_bias
+#define best_S154_constant_model_55_conv_bias_OUT_SCALE	3.711510882573925e-05
+#define best_S154_constant_model_55_conv_bias_OUT_QSCALE	78
+#define best_S154_constant_model_55_conv_bias_OUT_QNORM	21
+#define best_S154_constant_model_55_conv_bias_OUT_ZERO_POINT	0
+#define best_S154_constant_model_55_conv_bias_Q	0
+// S155_Conv_95_fusion
+#define best_S155_Conv_95_fusion_OUT_SCALE	0.02392652245128856
+#define best_S155_Conv_95_fusion_OUT_QSCALE	98
+#define best_S155_Conv_95_fusion_OUT_QNORM	12
+#define best_S155_Conv_95_fusion_OUT_ZERO_POINT	25
+#define best_S155_Conv_95_fusion_Q	0
+// S156_Conv_97_weights
+#define best_S156_Conv_97_weights_OUT_SCALE	0.0067765600979328156
+#define best_S156_Conv_97_weights_OUT_QSCALE	111
+#define best_S156_Conv_97_weights_OUT_QNORM	14
+#define best_S156_Conv_97_weights_OUT_ZERO_POINT	128
+#define best_S156_Conv_97_weights_Q	0
+// S157_constant_model_56_conv_bias
+#define best_S157_constant_model_56_conv_bias_OUT_SCALE	0.0003100788564199754
+#define best_S157_constant_model_56_conv_bias_OUT_QSCALE	81
+#define best_S157_constant_model_56_conv_bias_OUT_QNORM	18
+#define best_S157_constant_model_56_conv_bias_OUT_ZERO_POINT	0
+#define best_S157_constant_model_56_conv_bias_Q	0
+// S158_Conv_97_fusion
+#define best_S158_Conv_97_fusion_OUT_SCALE	0.10651957007015453
+#define best_S158_Conv_97_fusion_OUT_QSCALE	109
+#define best_S158_Conv_97_fusion_OUT_QNORM	10
+#define best_S158_Conv_97_fusion_OUT_ZERO_POINT	39
+#define best_S158_Conv_97_fusion_Q	0
+// S159_Conv_99_weights
+#define best_S159_Conv_99_weights_OUT_SCALE	0.002395530231297016
+#define best_S159_Conv_99_weights_OUT_QSCALE	78
+#define best_S159_Conv_99_weights_OUT_QNORM	15
+#define best_S159_Conv_99_weights_OUT_ZERO_POINT	128
+#define best_S159_Conv_99_weights_Q	0
+// S160_constant_model_57_conv_bias
+#define best_S160_constant_model_57_conv_bias_OUT_SCALE	8.668975283315173e-05
+#define best_S160_constant_model_57_conv_bias_OUT_QSCALE	91
+#define best_S160_constant_model_57_conv_bias_OUT_QNORM	20
+#define best_S160_constant_model_57_conv_bias_OUT_ZERO_POINT	0
+#define best_S160_constant_model_57_conv_bias_Q	0
+// S161_Conv_99_fusion
+#define best_S161_Conv_99_fusion_OUT_SCALE	0.10052356252483294
+#define best_S161_Conv_99_fusion_OUT_QSCALE	103
+#define best_S161_Conv_99_fusion_OUT_QNORM	10
+#define best_S161_Conv_99_fusion_OUT_ZERO_POINT	31
+#define best_S161_Conv_99_fusion_Q	0
+// S162_Conv_101_weights
+#define best_S162_Conv_101_weights_OUT_SCALE	0.0062606241554021835
+#define best_S162_Conv_101_weights_OUT_QSCALE	103
+#define best_S162_Conv_101_weights_OUT_QNORM	14
+#define best_S162_Conv_101_weights_OUT_ZERO_POINT	128
+#define best_S162_Conv_101_weights_Q	0
+// S163_constant_model_58_conv_bias
+#define best_S163_constant_model_58_conv_bias_OUT_SCALE	0.00014979496441330981
+#define best_S163_constant_model_58_conv_bias_OUT_QSCALE	79
+#define best_S163_constant_model_58_conv_bias_OUT_QNORM	19
+#define best_S163_constant_model_58_conv_bias_OUT_ZERO_POINT	0
+#define best_S163_constant_model_58_conv_bias_Q	0
+// S164_Conv_101_fusion
+#define best_S164_Conv_101_fusion_OUT_SCALE	0.07855689852845435
+#define best_S164_Conv_101_fusion_OUT_QSCALE	80
+#define best_S164_Conv_101_fusion_OUT_QNORM	10
+#define best_S164_Conv_101_fusion_OUT_ZERO_POINT	20
+#define best_S164_Conv_101_fusion_Q	0
+// S165_constant_model_59_ia_0_implicit
+#define best_S165_constant_model_59_ia_0_implicit_OUT_SCALE	0.033447265625
+#define best_S165_constant_model_59_ia_0_implicit_OUT_QSCALE	69
+#define best_S165_constant_model_59_ia_0_implicit_OUT_QNORM	11
+#define best_S165_constant_model_59_ia_0_implicit_OUT_ZERO_POINT	0
+#define best_S165_constant_model_59_ia_0_implicit_Q	0
+// S166_expr_0
+#define best_S166_expr_0_OUT_SCALE	0.09801326265522078
+#define best_S166_expr_0_OUT_QSCALE	100
+#define best_S166_expr_0_OUT_QNORM	10
+#define best_S166_expr_0_OUT_ZERO_POINT	55
+#define best_S166_expr_0_Q	0
+// S168_Conv_104_weights
+#define best_S168_Conv_104_weights_OUT_SCALE	0.0007200334803201258
+#define best_S168_Conv_104_weights_OUT_QSCALE	94
+#define best_S168_Conv_104_weights_OUT_QNORM	17
+#define best_S168_Conv_104_weights_OUT_ZERO_POINT	128
+#define best_S168_Conv_104_weights_Q	0
+// S169_constant_model_59_m_0_bias
+#define best_S169_constant_model_59_m_0_bias_OUT_SCALE	7.057283062716923e-05
+#define best_S169_constant_model_59_m_0_bias_OUT_QSCALE	74
+#define best_S169_constant_model_59_m_0_bias_OUT_QNORM	20
+#define best_S169_constant_model_59_m_0_bias_OUT_ZERO_POINT	0
+#define best_S169_constant_model_59_m_0_bias_Q	0
+// S170_Conv_104
+#define best_S170_Conv_104_OUT_SCALE	0.2824103534221649
+#define best_S170_Conv_104_OUT_QSCALE	72
+#define best_S170_Conv_104_OUT_QNORM	8
+#define best_S170_Conv_104_OUT_ZERO_POINT	128
+#define best_S170_Conv_104_Q	0
+// Output_1
+#define best_Output_1_OUT_SCALE	0.2824103534221649
+#define best_Output_1_OUT_QSCALE	72
+#define best_Output_1_OUT_QNORM	8
+#define best_Output_1_OUT_ZERO_POINT	128
+#define best_Output_1_Q	0
+// S173_constant_model_59_ia_1_implicit
+#define best_S173_constant_model_59_ia_1_implicit_OUT_SCALE	0.038726806640625
+#define best_S173_constant_model_59_ia_1_implicit_OUT_QSCALE	79
+#define best_S173_constant_model_59_ia_1_implicit_OUT_QNORM	11
+#define best_S173_constant_model_59_ia_1_implicit_OUT_ZERO_POINT	0
+#define best_S173_constant_model_59_ia_1_implicit_Q	0
+// S174_expr_1
+#define best_S174_expr_1_OUT_SCALE	0.10865055159026502
+#define best_S174_expr_1_OUT_QSCALE	111
+#define best_S174_expr_1_OUT_QNORM	10
+#define best_S174_expr_1_OUT_ZERO_POINT	53
+#define best_S174_expr_1_Q	0
+// S176_Conv_109_weights
+#define best_S176_Conv_109_weights_OUT_SCALE	0.00038610902265645564
+#define best_S176_Conv_109_weights_OUT_QSCALE	101
+#define best_S176_Conv_109_weights_OUT_QNORM	18
+#define best_S176_Conv_109_weights_OUT_ZERO_POINT	128
+#define best_S176_Conv_109_weights_Q	0
+// S177_constant_model_59_m_1_bias
+#define best_S177_constant_model_59_m_1_bias_OUT_SCALE	4.195095828560204e-05
+#define best_S177_constant_model_59_m_1_bias_OUT_QSCALE	88
+#define best_S177_constant_model_59_m_1_bias_OUT_QNORM	21
+#define best_S177_constant_model_59_m_1_bias_OUT_ZERO_POINT	0
+#define best_S177_constant_model_59_m_1_bias_Q	0
+// S178_Conv_109
+#define best_S178_Conv_109_OUT_SCALE	0.16889865696430206
+#define best_S178_Conv_109_OUT_QSCALE	86
+#define best_S178_Conv_109_OUT_QNORM	9
+#define best_S178_Conv_109_OUT_ZERO_POINT	128
+#define best_S178_Conv_109_Q	0
+// Output_2
+#define best_Output_2_OUT_SCALE	0.16889865696430206
+#define best_Output_2_OUT_QSCALE	86
+#define best_Output_2_OUT_QNORM	9
+#define best_Output_2_OUT_ZERO_POINT	128
+#define best_Output_2_Q	0
+// S181_constant_model_59_ia_2_implicit
+#define best_S181_constant_model_59_ia_2_implicit_OUT_SCALE	0.059967041015625
+#define best_S181_constant_model_59_ia_2_implicit_OUT_QSCALE	123
+#define best_S181_constant_model_59_ia_2_implicit_OUT_QNORM	11
+#define best_S181_constant_model_59_ia_2_implicit_OUT_ZERO_POINT	0
+#define best_S181_constant_model_59_ia_2_implicit_Q	0
+// S182_expr_2
+#define best_S182_expr_2_OUT_SCALE	0.09801839379703298
+#define best_S182_expr_2_OUT_QSCALE	100
+#define best_S182_expr_2_OUT_QNORM	10
+#define best_S182_expr_2_OUT_ZERO_POINT	73
+#define best_S182_expr_2_Q	0
+// S184_Conv_114_weights
+#define best_S184_Conv_114_weights_OUT_SCALE	0.000895646633580327
+#define best_S184_Conv_114_weights_OUT_QSCALE	117
+#define best_S184_Conv_114_weights_OUT_QNORM	17
+#define best_S184_Conv_114_weights_OUT_ZERO_POINT	128
+#define best_S184_Conv_114_weights_Q	0
+// S185_constant_model_59_m_2_bias
+#define best_S185_constant_model_59_m_2_bias_OUT_SCALE	8.77898444332634e-05
+#define best_S185_constant_model_59_m_2_bias_OUT_QSCALE	92
+#define best_S185_constant_model_59_m_2_bias_OUT_QNORM	20
+#define best_S185_constant_model_59_m_2_bias_OUT_ZERO_POINT	0
+#define best_S185_constant_model_59_m_2_bias_Q	0
+// S186_Conv_114
+#define best_S186_Conv_114_OUT_SCALE	0.3031143546104431
+#define best_S186_Conv_114_OUT_QSCALE	78
+#define best_S186_Conv_114_OUT_QNORM	8
+#define best_S186_Conv_114_OUT_ZERO_POINT	128
+#define best_S186_Conv_114_Q	0
+// Output_3
+#define best_Output_3_OUT_SCALE	0.3031143546104431
+#define best_Output_3_OUT_QSCALE	78
+#define best_Output_3_OUT_QNORM	8
+#define best_Output_3_OUT_ZERO_POINT	128
+#define best_Output_3_Q	0
+#endif //BEST_GRAPHINFO_H

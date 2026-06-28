@@ -1,0 +1,18 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+/home/qy/GAP9_SDK/gap9_sdk_private-release-v5.18.5/rtos/pmsis/implem/include/pmsis_it.h
+
+/home/qy/GAP9_SDK/gap9_sdk_private-release-v5.18.5/rtos/pmsis/os/freeRTOS/vendors/gwt/gap9/src/device/gap_iet.S
+pmsis_it.h
+/home/qy/GAP9_SDK/gap9_sdk_private-release-v5.18.5/rtos/pmsis/os/freeRTOS/vendors/gwt/gap9/src/device/pmsis_it.h
+
+/home/qy/GAP9_SDK/gap9_sdk_private-release-v5.18.5/rtos/pmsis/os/freeRTOS/vendors/gwt/gap9/src/device/startup_gap.S
+pmsis_it.h
+/home/qy/GAP9_SDK/gap9_sdk_private-release-v5.18.5/rtos/pmsis/os/freeRTOS/vendors/gwt/gap9/src/device/pmsis_it.h
+
